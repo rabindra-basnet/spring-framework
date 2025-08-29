@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+        http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!--    Collection Type insertion  LIST, SET, -->
+        <bean class="com.codewithrabindra.Collections.Employee" name="Employee" >
+            <property name="employeeName" value="Rabindra Basnet"/>
+            <property name="phoneNumbers" >
+                <list>
+                    <value>192345678</value>
+                    <value>192345670</value>
+                    <value>1923456781</value>
+                    <value>23456129</value>
+                    <value>112345690</value>
+                </list>
+            </property>
+            <property name="addresses">
+                <set>
+                    <value>
+                        Kathmandu
+                    </value>
+                    <value>Pokhara</value>
+                    <value>p</value>
+                </set>
+            </property>
+            <property name="courses">
+                <map>
+                    <entry key="Java" value="30 days"/>
+                    <entry key="Python" value="20 days"/>
+                    <entry key="JavaScript" value="25 days"/>
+                    <entry key="SQL" value="15 days"/>
+                </map>
+            </property>
+            <property name="details">
+                <props>
+                    <prop key="name">Rabindra</prop>
+                    <prop key="peanuts">peanuts</prop>
+                </props>
+            </property>
+        </bean>
+</beans>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+        http://www.springframework.org/schema/context/spring-context.xsd">
+
+<!--    This is beans for student class-->
+<!--    <bean class="com.codewithrabindra.Student" name="Student">-->
+<!--        <property name="studentId" value="22322"/>-->
+<!--        <property name="studentName" value="Rabindra Basnet" />-->
+<!--    <property name="studentAddress" value="Kathmandu"/>-->
+<!--    </bean>-->
+<!--    primitive types value injection-->
+    <bean  class="com.codewithrabindra.Student" name="Student"
+           p:studentId="2323"
+           p:studentName="Rabindra Basnet"
+           p:studentAddress="Kathmandu"/>
+    <bean  class="com.codewithrabindra.Student" name="Student1"
+           p:studentId="23213"
+           p:studentName="Rabi Basnet"
+           p:studentAddress="Pokhara"/>
+
+<!--    Collection Type insertion  LIST, SET, -->
+<!--    <bean>-->
+<!--        <property name="">-->
+<!--            <list>-->
+<!--                <value>19</value>-->
+<!--                <value>190</value>-->
+<!--                <value>191</value>-->
+<!--                <value>129</value>-->
+<!--                <value>190</value>-->
+<!--            </list>-->
+<!--        </property>-->
+<!--    </bean>-->
+<!--&lt;!&ndash; map collection type &ndash;&gt;-->
+<!--    <bean>-->
+<!--        <property name="">-->
+<!--            <map>-->
+<!--                <entry key="java" value="1 day"/>-->
+<!--                <entry key="python" value="3sec"/>-->
+<!--                <entry key="go" value="10 days"/>-->
+<!--                <entry key="grpc" value="20 sec"/>-->
+<!--            </map>-->
+<!--        </property>-->
+<!--    </bean>-->
+
+<!--    properties-->
+<!--<bean>-->
+<!--    <property name="">-->
+<!--        <props>-->
+<!--            <prop key="name">Rabindra</prop>>-->
+<!--            <prop key="penauts">penauts</prop>>-->
+<!--        </props>-->
+<!--    </property>-->
+<!--</bean>-->
+
+</beans>
